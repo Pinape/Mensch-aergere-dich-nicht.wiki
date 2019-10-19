@@ -9,3 +9,9 @@ Wir Programmieren das Brettspiel "Mensch ärgere dich nicht" in zunächst verein
 Das Teamprojekt entsteht als Studienarbeit für das Fach Web Engineering. 
 
 ## Credits
+
+Katharina Peetz
+Svenja Weber
+Andrea Thiel
+Lisa Okezie
+Johannes Munker
