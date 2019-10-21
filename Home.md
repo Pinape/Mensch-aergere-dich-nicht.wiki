@@ -12,8 +12,8 @@ Das Teamprojekt entsteht als Studienarbeit für das Fach Web Engineering.
 Derzeit befinden wir uns in der Planung des Projekts. 
 
 ## Geplante Zusatzregeln
-“Brücke” hat eine Spieler zwei Spielfiguren hintereinander stehen, können die anderen Spieler nicht daran vorbei ziehen.
-Rückwärts schlagen (Steht ein Spieler hinter einem kann man mit “1” den Spieler hinter sich schlagen)
+* “Brücke” hat eine Spieler zwei Spielfiguren hintereinander stehen, können die anderen Spieler nicht daran vorbei ziehen
+* Rückwärts schlagen (Steht ein Spieler hinter einem kann man mit “1” den Spieler hinter sich schlagen)
 
 ## Credits
 
